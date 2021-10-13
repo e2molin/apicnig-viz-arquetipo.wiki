@@ -5,8 +5,6 @@ https://mapea-lite-6.desarrollo.guadaltel.es/api-core/
 
 ## 🔵Capas raster XYZ
 
-[🔙 Volver](https://github.com/e2molin/viz-arquetipo#readme)
-
 Las capas XYZ son servicios de información geográfica en forma de tiles. Cada tile representa una combinación de tres parámetros. Las capas XYZ presentan la siguiente estructura https://rts.larioja.org/mapa-base/rioja/{z}/{x}/{y}.png . {z} especifica el nivel de zoom, {x} el número de columna y {y} el número de fila
 
 Se pueden construir de varias maneras:
@@ -41,8 +39,6 @@ Donde:
 
 
 ## 🔵 Capas raster TMS
-
-[🔙 Volver](https://github.com/e2molin/viz-arquetipo#readme)
 
 Las capas TMS (Tile Map Service) son servicios de información geográfica en forma de tiles muy similares a las capas XYZ. El protocolo TMS de OSGeo permite que los tiles usen índices numéricos y aporten metadatos para la configuración e investigación. Las capas TMS presentan la siguiente estructura:
 
@@ -87,8 +83,3 @@ Donde:
 * **projection**: La proyección destino de la capa.
 * **visibility**: Indica si la capa estará por defecto visible o no.
 
-
-
----
-
-[🔙 Volver](https://github.com/e2molin/viz-arquetipo#readme)
