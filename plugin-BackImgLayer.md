@@ -1,7 +1,7 @@
 # 🔌 [BackImgLayer]
 
 
-## Definición de un control **BackImgLayer**
+## Definición de un plugin **BackImgLayer**
 
 ```javascript
 const mp9 = new M.plugin.BackImgLayer({
