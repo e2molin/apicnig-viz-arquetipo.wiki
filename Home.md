@@ -1,7 +1,7 @@
 # API-CNIG
 
 <p align="center">
-  <img src="imgages/../images/APICNIG-4-dummies-redux.jpg" height="152" />
+  <img src="images/APICNIG-4-dummies-redux.jpg"  />
 </p>
 <h1 align="center"><strong>API-CNIG 4 Dummies</strong> <small>Aprendiendo</small></h1>
 <p align="center">
