@@ -4,14 +4,14 @@
 
 [**Personalizar el mapa**](Personalizar-el-mapa)
 
-[**Fichero configuración**](concept-configfile)
+[**Fichero configuración**](Concept-configfile)
 
 [Añadiendo capas raster](Capas-raster)  
 
-* [WMS & WMTS](conceptLayers)
-* [XYZ & TMS](concept-rasterXYZ)
+* [WMS & WMTS](Concept-rasterLayers)
+* [XYZ & TMS](Concept-rasterXYZ)
   
 [Añadiendo plugins](adding-plugins)
-* [BackImgLayer](plugin-BackImgLayer)
+* [BackImgLayer](Plugin-BackImgLayer)
 
-[Snippets](snippets)
+[Snippets](Code-snippets)
